@@ -1,0 +1,13 @@
+OEIS A108866. Prime inputs and composite exclusions for Ordowski's numerator test
+Copyright 2026 Markus Pattung
+
+The Lean 4 formalizations and verification scripts in this repository are
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Definitions and theorem statements marked as adapted from Formal Conjectures
+are adapted from the following upstream file(s):
+
+https://github.com/google-deepmind/formal-conjectures/blob/8d74a57aadafa82413b97f04af34c2b363427eef/FormalConjectures/OEIS/108866.lean
+
+Copyright 2026 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0.
